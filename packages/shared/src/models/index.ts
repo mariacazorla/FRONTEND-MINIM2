@@ -11,3 +11,4 @@ export * from './report.model';
 export * from './safety-alert.model';
 export * from './orla.model';
 export * from './chat.model';
+export * from './activity.model';
