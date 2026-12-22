@@ -14,13 +14,16 @@
   "dependencies": {
     "@nanostores/react": "^2.0.1",
     "@studate/shared": "*",
+    "leaflet": "^1.9.4",
     "nanostores": "^1.5.5",
     "react": "19.3.0",
     "react-dom": "19.3.0",
+    "react-leaflet": "^5.0.0",
     "react-router-dom": "^7.18.4"
   },
   "devDependencies": {
     "@testing-library/react": "^16.3.3",
+    "@types/leaflet": "^1.9.23",
     "@types/node": "^24.13.3",
     "@types/react": "~19.3.0",
     "@types/react-dom": "~19.3.0",
