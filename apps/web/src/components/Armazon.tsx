@@ -124,6 +124,7 @@ export function Armazon({ tipo, subtitulo, seccion, enlaces }: ArmazonProps) {
 const ENLACES_ESTUDIANTE: EnlaceMenu[] = [
   { to: '/orla', texto: 'La Orla', icono: 'orla' },
   { to: '/dates', texto: 'Mis Dates', icono: 'chat' },
+  { to: '/extraescolares', texto: 'Extraescolares', icono: 'mapa' },
   { to: '/perfil', texto: 'Mi perfil', icono: 'usuario' },
 ];
 

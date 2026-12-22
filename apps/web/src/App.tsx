@@ -4,6 +4,7 @@ import { ArmazonAdmin, ArmazonEstudiante } from './components/Armazon';
 import { Layout } from './components/Layout';
 import { SoloConSesion, SoloRol, SoloSinSesion } from './components/RutasProtegidas';
 import { DatesAdmin, OrlaAdmin, SeguridadAdmin, UsuarioForm, UsuariosAdmin } from './pages/admin';
+import { Mapa } from './pages/Mapa';
 import { MisDates } from './pages/MisDates';
 import { MiPerfil } from './pages/MiPerfil';
 import { Orla } from './pages/Orla';
@@ -35,6 +36,7 @@ export default function App() {
             {/* Mis Dates: la lista y, con un id, la conversación de ese Date */}
             <Route path="/dates" element={<MisDates />} />
             <Route path="/dates/:dateId" element={<MisDates />} />
+            <Route path="/extraescolares" element={<Mapa />} />
             <Route path="/perfil" element={<MiPerfil />} />
           </Route>
         </Route>
